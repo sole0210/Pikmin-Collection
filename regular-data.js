@@ -598,6 +598,63 @@ window.REGULAR_DECOR_CATEGORIES = [
     ]
   },
   {
+    "key": "regular-forest-stag-beetle-rare",
+    "name": "Forest",
+    "decor": "Stag Beetle (Rare)",
+    "icon": "+",
+    "source": "Pikipedia Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-stag-beetle-rare",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/8/88/Decor_Red_Stag_Beetle_%28Rare%29.png/100px-Decor_Red_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "yellow-decor-yellow-stag-beetle-rare",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/9/99/Decor_Yellow_Stag_Beetle_%28Rare%29.png/100px-Decor_Yellow_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "blue-decor-blue-stag-beetle-rare",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/f/f2/Decor_Blue_Stag_Beetle_%28Rare%29.png/100px-Decor_Blue_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "white-decor-white-stag-beetle-rare",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/6/62/Decor_White_Stag_Beetle_%28Rare%29.png/100px-Decor_White_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "purple-decor-purple-stag-beetle-rare",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/b/b2/Decor_Purple_Stag_Beetle_%28Rare%29.png/100px-Decor_Purple_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "rock-decor-rock-stag-beetle-rare",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Rock_Stag_Beetle_%28Rare%29.png/100px-Decor_Rock_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "winged-decor-winged-stag-beetle-rare",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/9/91/Decor_Winged_Stag_Beetle_%28Rare%29.png/100px-Decor_Winged_Stag_Beetle_%28Rare%29.png"
+      },
+      {
+        "key": "ice-decor-ice-stag-beetle-rare",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/4/45/Decor_Ice_Stag_Beetle_%28Rare%29.png/100px-Decor_Ice_Stag_Beetle_%28Rare%29.png"
+      }
+    ]
+  },
+  {
     "key": "regular-forest-acorn",
     "name": "Forest",
     "decor": "Acorn",
@@ -651,6 +708,63 @@ window.REGULAR_DECOR_CATEGORIES = [
         "type": "ice",
         "label": "얼음",
         "image": "https://pikmin.wiki.gallery/images/thumb/b/b9/Decor_Ice_Acorn.png/81px-Decor_Ice_Acorn.png"
+      }
+    ]
+  },
+  {
+    "key": "regular-forest-acorn-rare",
+    "name": "Forest",
+    "decor": "Acorn (Rare)",
+    "icon": "+",
+    "source": "Pikipedia Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-acorn-rare",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/c/ca/Decor_Red_Acorn_%28Rare%29.png/100px-Decor_Red_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "yellow-decor-yellow-acorn-rare",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/c/ce/Decor_Yellow_Acorn_%28Rare%29.png/100px-Decor_Yellow_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "blue-decor-blue-acorn-rare",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/1/12/Decor_Blue_Acorn_%28Rare%29.png/100px-Decor_Blue_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "white-decor-white-acorn-rare",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/8/81/Decor_White_Acorn_%28Rare%29.png/100px-Decor_White_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "purple-decor-purple-acorn-rare",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/3/34/Decor_Purple_Acorn_%28Rare%29.png/100px-Decor_Purple_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "rock-decor-rock-acorn-rare",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/4/4b/Decor_Rock_Acorn_%28Rare%29.png/100px-Decor_Rock_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "winged-decor-winged-acorn-rare",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/5/54/Decor_Winged_Acorn_%28Rare%29.png/100px-Decor_Winged_Acorn_%28Rare%29.png"
+      },
+      {
+        "key": "ice-decor-ice-acorn-rare",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/6/6f/Decor_Ice_Acorn_%28Rare%29.png/100px-Decor_Ice_Acorn_%28Rare%29.png"
       }
     ]
   },
@@ -1449,6 +1563,63 @@ window.REGULAR_DECOR_CATEGORIES = [
         "type": "winged",
         "label": "날개",
         "image": "https://pikmin.wiki.gallery/images/thumb/1/14/Decor_Winged_Baguette_%28Rare%29.png/100px-Decor_Winged_Baguette_%28Rare%29.png"
+      }
+    ]
+  },
+  {
+    "key": "regular-bakery-pastry",
+    "name": "Bakery",
+    "decor": "Pastry",
+    "icon": "+",
+    "source": "Pikipedia Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-pastry",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/e/eb/Decor_Red_Pastry.png/100px-Decor_Red_Pastry.png"
+      },
+      {
+        "key": "yellow-decor-yellow-pastry",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/2/23/Decor_Yellow_Pastry.png/100px-Decor_Yellow_Pastry.png"
+      },
+      {
+        "key": "blue-decor-blue-pastry",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/9/9a/Decor_Blue_Pastry.png/100px-Decor_Blue_Pastry.png"
+      },
+      {
+        "key": "white-decor-white-pastry",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/3/38/Decor_White_Pastry.png/100px-Decor_White_Pastry.png"
+      },
+      {
+        "key": "purple-decor-purple-pastry",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/7/73/Decor_Purple_Pastry.png/100px-Decor_Purple_Pastry.png"
+      },
+      {
+        "key": "rock-decor-rock-pastry",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/b/b4/Decor_Rock_Pastry.png/100px-Decor_Rock_Pastry.png"
+      },
+      {
+        "key": "winged-decor-winged-pastry",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/8/80/Decor_Winged_Pastry.png/100px-Decor_Winged_Pastry.png"
+      },
+      {
+        "key": "ice-decor-ice-pastry",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/5/52/Decor_Ice_Pastry.png/100px-Decor_Ice_Pastry.png"
       }
     ]
   },
