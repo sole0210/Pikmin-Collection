@@ -541,63 +541,6 @@ window.REGULAR_DECOR_CATEGORIES = [
     ]
   },
   {
-    "key": "regular-forest-stag-beetle",
-    "name": "Forest",
-    "decor": "Stag Beetle",
-    "icon": "+",
-    "source": "Pikipedia Decor Pikmin",
-    "items": [
-      {
-        "key": "red-decor-red-stag-beetle",
-        "type": "red",
-        "label": "빨강",
-        "image": "https://pikmin.wiki.gallery/images/thumb/0/0b/Decor_Red_Stag_Beetle.png/100px-Decor_Red_Stag_Beetle.png"
-      },
-      {
-        "key": "yellow-decor-yellow-stag-beetle",
-        "type": "yellow",
-        "label": "노랑",
-        "image": "https://pikmin.wiki.gallery/images/thumb/a/a7/Decor_Yellow_Stag_Beetle.png/100px-Decor_Yellow_Stag_Beetle.png"
-      },
-      {
-        "key": "blue-decor-blue-stag-beetle",
-        "type": "blue",
-        "label": "파랑",
-        "image": "https://pikmin.wiki.gallery/images/thumb/9/9e/Decor_Blue_Stag_Beetle.png/100px-Decor_Blue_Stag_Beetle.png"
-      },
-      {
-        "key": "white-decor-white-stag-beetle",
-        "type": "white",
-        "label": "하양",
-        "image": "https://pikmin.wiki.gallery/images/thumb/b/bc/Decor_White_Stag_Beetle.png/100px-Decor_White_Stag_Beetle.png"
-      },
-      {
-        "key": "purple-decor-purple-stag-beetle",
-        "type": "purple",
-        "label": "보라",
-        "image": "https://pikmin.wiki.gallery/images/thumb/0/0e/Decor_Purple_Stag_Beetle.png/96px-Decor_Purple_Stag_Beetle.png"
-      },
-      {
-        "key": "rock-decor-rock-stag-beetle",
-        "type": "rock",
-        "label": "바위",
-        "image": "https://pikmin.wiki.gallery/images/thumb/c/c6/Decor_Rock_Stag_Beetle.png/85px-Decor_Rock_Stag_Beetle.png"
-      },
-      {
-        "key": "winged-decor-winged-stag-beetle",
-        "type": "winged",
-        "label": "날개",
-        "image": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Winged_Stag_Beetle.png/100px-Decor_Winged_Stag_Beetle.png"
-      },
-      {
-        "key": "ice-decor-ice-stag-beetle",
-        "type": "ice",
-        "label": "얼음",
-        "image": "https://pikmin.wiki.gallery/images/thumb/4/4c/Decor_Ice_Stag_Beetle.png/79px-Decor_Ice_Stag_Beetle.png"
-      }
-    ]
-  },
-  {
     "key": "regular-forest-stag-beetle-rare",
     "name": "Forest",
     "decor": "Stag Beetle (Rare)",
