@@ -2648,5 +2648,62 @@ window.SPECIAL_DECOR_CATEGORIES = [
         "image": "https://pikmin.wiki.gallery/images/thumb/b/b5/Decor_Ice_Wurst.png/100px-Decor_Ice_Wurst.png"
       }
     ]
+  },
+  {
+    "key": "special-halloween-stained-glass",
+    "name": "Halloween: Stained Glass",
+    "decor": "Special Decor",
+    "icon": "*",
+    "source": "Pikipedia Special Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-halloween-stained-glass",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/e/e5/Decor_Red_Halloween_Stained_Glass.png/100px-Decor_Red_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "yellow-decor-yellow-halloween-stained-glass",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/f/fe/Decor_Yellow_Halloween_Stained_Glass.png/100px-Decor_Yellow_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "blue-decor-blue-halloween-stained-glass",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/d/d3/Decor_Blue_Halloween_Stained_Glass.png/100px-Decor_Blue_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "white-decor-white-halloween-stained-glass",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/7/7f/Decor_White_Halloween_Stained_Glass.png/100px-Decor_White_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "purple-decor-purple-halloween-stained-glass",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/c/c2/Decor_Purple_Halloween_Stained_Glass.png/100px-Decor_Purple_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "rock-decor-rock-halloween-stained-glass",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/2/2d/Decor_Rock_Halloween_Stained_Glass.png/100px-Decor_Rock_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "winged-decor-winged-halloween-stained-glass",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/1/17/Decor_Winged_Halloween_Stained_Glass.png/100px-Decor_Winged_Halloween_Stained_Glass.png"
+      },
+      {
+        "key": "ice-decor-ice-halloween-stained-glass",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Ice_Halloween_Stained_Glass.png/100px-Decor_Ice_Halloween_Stained_Glass.png"
+      }
+    ]
   }
 ];
