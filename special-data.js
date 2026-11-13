@@ -2705,5 +2705,62 @@ window.SPECIAL_DECOR_CATEGORIES = [
         "image": "https://pikmin.wiki.gallery/images/thumb/5/56/Decor_Ice_Halloween_Stained_Glass.png/100px-Decor_Ice_Halloween_Stained_Glass.png"
       }
     ]
+  },
+  {
+    "key": "special-5th-anniversary-toy-jewelry",
+    "name": "5th Anniversary Toy Jewelry",
+    "decor": "Special Decor",
+    "icon": "*",
+    "source": "Pikipedia Special Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-5th-anniversary-toy-jewelry",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/0/02/Decor_Red_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Red_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "yellow-decor-yellow-5th-anniversary-toy-jewelry",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/7/77/Decor_Yellow_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Yellow_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "blue-decor-blue-5th-anniversary-toy-jewelry",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/1/14/Decor_Blue_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Blue_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "white-decor-white-5th-anniversary-toy-jewelry",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/1/1b/Decor_White_5th_Anniversary_Toy_Jewelry.png/100px-Decor_White_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "purple-decor-purple-5th-anniversary-toy-jewelry",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/5/59/Decor_Purple_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Purple_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "rock-decor-rock-5th-anniversary-toy-jewelry",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/f/fd/Decor_Rock_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Rock_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "winged-decor-winged-5th-anniversary-toy-jewelry",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/0/06/Decor_Winged_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Winged_5th_Anniversary_Toy_Jewelry.png"
+      },
+      {
+        "key": "ice-decor-ice-5th-anniversary-toy-jewelry",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Ice_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Ice_5th_Anniversary_Toy_Jewelry.png"
+      }
+    ]
   }
 ];
