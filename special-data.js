@@ -2762,5 +2762,62 @@ window.SPECIAL_DECOR_CATEGORIES = [
         "image": "https://pikmin.wiki.gallery/images/thumb/5/50/Decor_Ice_5th_Anniversary_Toy_Jewelry.png/100px-Decor_Ice_5th_Anniversary_Toy_Jewelry.png"
       }
     ]
+  },
+  {
+    "key": "special-handbell",
+    "name": "Handbell",
+    "decor": "Special Decor",
+    "icon": "*",
+    "source": "Pikipedia Special Decor Pikmin",
+    "items": [
+      {
+        "key": "red-decor-red-handbell",
+        "type": "red",
+        "label": "빨강",
+        "image": "https://pikmin.wiki.gallery/images/thumb/7/70/Decor_Red_Handbell.png/100px-Decor_Red_Handbell.png"
+      },
+      {
+        "key": "yellow-decor-yellow-handbell",
+        "type": "yellow",
+        "label": "노랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/e/e5/Decor_Yellow_Handbell.png/100px-Decor_Yellow_Handbell.png"
+      },
+      {
+        "key": "blue-decor-blue-handbell",
+        "type": "blue",
+        "label": "파랑",
+        "image": "https://pikmin.wiki.gallery/images/thumb/c/c3/Decor_Blue_Handbell.png/100px-Decor_Blue_Handbell.png"
+      },
+      {
+        "key": "white-decor-white-handbell",
+        "type": "white",
+        "label": "하양",
+        "image": "https://pikmin.wiki.gallery/images/thumb/4/48/Decor_White_Handbell.png/100px-Decor_White_Handbell.png"
+      },
+      {
+        "key": "purple-decor-purple-handbell",
+        "type": "purple",
+        "label": "보라",
+        "image": "https://pikmin.wiki.gallery/images/thumb/3/3c/Decor_Purple_Handbell.png/100px-Decor_Purple_Handbell.png"
+      },
+      {
+        "key": "rock-decor-rock-handbell",
+        "type": "rock",
+        "label": "바위",
+        "image": "https://pikmin.wiki.gallery/images/thumb/3/39/Decor_Rock_Handbell.png/100px-Decor_Rock_Handbell.png"
+      },
+      {
+        "key": "winged-decor-winged-handbell",
+        "type": "winged",
+        "label": "날개",
+        "image": "https://pikmin.wiki.gallery/images/thumb/a/ac/Decor_Winged_Handbell.png/100px-Decor_Winged_Handbell.png"
+      },
+      {
+        "key": "ice-decor-ice-handbell",
+        "type": "ice",
+        "label": "얼음",
+        "image": "https://pikmin.wiki.gallery/images/thumb/2/28/Decor_Ice_Handbell.png/100px-Decor_Ice_Handbell.png"
+      }
+    ]
   }
 ];
